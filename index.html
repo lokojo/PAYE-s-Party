@@ -243,6 +243,47 @@ document.getElementById('segundos').innerHTML=segundos;
 },1000);
 
 </script>
+<button
+type="button"
+id="confirmarBtn">
+CONFIRMAR ASISTENCIA
+</button>
+<script>
+
+document.getElementById('confirmarBtn').addEventListener('click', () => {
+
+const nombre =
+document.getElementById('nombre').value;
+
+const personas =
+document.getElementById('personas').value;
+
+const mensaje =
+document.getElementById('mensaje').value;
+
+const asistencia =
+document.querySelector('.attendance-option.selected')
+?.dataset.value || 'Sí';
+
+const texto = `🎉 PAYE'S PARTY
+
+Nombre: ${nombre}
+
+Asistencia: ${asistencia}
+
+Cantidad de personas: ${personas}
+
+Mensaje:
+${mensaje}`;
+
+window.open(
+`https://wa.me/51975656094?text=${encodeURIComponent(texto)}`,
+'_blank'
+);
+
+});
+
+</script>
 
 </body>
 </html>
