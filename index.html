@@ -201,18 +201,79 @@ Abrir en Google Maps
 
 <section class="section">
 
-<h2>✅ Confirmación</h2>
+<div class="rsvp-card">
 
-<br>
+<div class="rsvp-badge">
+CONFIRMACIÓN
+</div>
 
-<a class="btn"
-target="_blank"
-href="https://wa.me/51975656094?text=Confirmo%20mi%20asistencia">
-Confirmar por WhatsApp
-</a>
+<h2 class="rsvp-title">
+¿NOS ACOMPAÑAS?
+</h2>
+
+<p class="rsvp-subtitle">
+Por favor confirma tu asistencia llenando el siguiente formulario.
+</p>
+
+<label>Tu Nombre y Apellido *</label>
+
+<input
+type="text"
+id="nombre"
+placeholder="Ej. Juan Paye">
+
+<label>¿Asistirás a la celebración? *</label>
+
+<div class="attendance-options">
+
+<div class="attendance-option selected"
+data-value="Sí asistiré">
+✅ Sí asistiré
+</div>
+
+<div class="attendance-option"
+data-value="No asistiré">
+❌ No asistiré
+</div>
+
+</div>
+
+<label>¿Cuántas personas asistirán?</label>
+
+<div class="counter">
+
+<button type="button" id="menos">−</button>
+
+<span id="personas">1</span>
+
+<button type="button" id="mas">+</button>
+
+</div>
+
+<p class="reserved">
+1 lugar reservado para ti
+</p>
+
+<label>Mensaje o sugerencia musical</label>
+
+<textarea
+id="mensaje"
+rows="4"
+placeholder="Déjanos un mensaje o recomiéndanos una canción para la fiesta..."></textarea>
+
+<button
+type="button"
+id="confirmarBtn"
+class="rsvp-btn">
+
+CONFIRMAR ASISTENCIA
+
+</button>
+
+</div>
 
 </section>
-
+  
 <footer>
 
 PAYE'S PARTY 2027
