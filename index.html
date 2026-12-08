@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PAYE'S PARTY</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:20px;
+background:linear-gradient(180deg,#000,#111);
+}
+
+h1{
+font-size:4rem;
+color:#d4af37;
+margin-bottom:20px;
+}
+
+.subtitle{
+font-size:1.4rem;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:#d4af37;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:30px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.section{
+padding:80px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+.timer{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+margin-top:30px;
+}
+
+.box{
+width:120px;
+background:#151515;
+border:1px solid #d4af37;
+padding:20px;
+border-radius:15px;
+}
+
+.number{
+font-size:2rem;
+font-weight:bold;
+color:#d4af37;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+}
+
+.location{
+background:#111;
+padding:30px;
+border-radius:20px;
+margin-top:40px;
+}
+
+footer{
+padding:50px;
+color:#999;
+}
+
+</style>
+
+</head>
+<body>
+
+<section class="hero">
+
+<h1>🎉 PAYE'S PARTY 🎉</h1>
+
+<p class="subtitle">
+Estás invitado a una noche inolvidable
+</p>
+
+<a href="#contador" class="btn">
+Ver Invitación
+</a>
+
+</section>
+
+<section id="contador" class="section">
+
+<h2>CUENTA REGRESIVA</h2>
+
+<div class="timer">
+
+<div class="box">
+<div id="dias" class="number">00</div>
+<div>Días</div>
+</div>
+
+<div class="box">
+<div id="horas" class="number">00</div>
+<div>Horas</div>
+</div>
+
+<div class="box">
+<div id="minutos" class="number">00</div>
+<div>Minutos</div>
+</div>
+
+<div class="box">
+<div id="segundos" class="number">00</div>
+<div>Segundos</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>📍 Lugar del Evento</h2>
+
+<div class="location">
+
+<p>
+Av. Principal 123 - Moquegua
+</p>
+
+<br>
+
+<a class="btn"
+target="_blank"
+href="https://maps.google.com">
+Abrir en Google Maps
+</a>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>📸 Galería</h2>
+
+<div class="gallery">
+
+<img src="https://picsum.photos/500/300?1">
+
+<img src="https://picsum.photos/500/300?2">
+
+<img src="https://picsum.photos/500/300?3">
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>✅ Confirmación</h2>
+
+<br>
+
+<a class="btn"
+target="_blank"
+href="https://wa.me/51999999999?text=Confirmo%20mi%20asistencia">
+Confirmar por WhatsApp
+</a>
+
+</section>
+
+<footer>
+
+PAYE'S PARTY 2027
+
+</footer>
+
+<script>
+
+const fechaEvento =
+new Date("January 31, 2027 20:00:00").getTime();
+
+setInterval(()=>{
+
+let ahora = new Date().getTime();
+
+let distancia = fechaEvento-ahora;
+
+let dias = Math.floor(distancia/(1000*60*60*24));
+let horas = Math.floor((distancia%(1000*60*60*24))/(1000*60*60));
+let minutos = Math.floor((distancia%(1000*60*60))/(1000*60));
+let segundos = Math.floor((distancia%(1000*60))/1000);
+
+document.getElementById('dias').innerHTML=dias;
+document.getElementById('horas').innerHTML=horas;
+document.getElementById('minutos').innerHTML=minutos;
+document.getElementById('segundos').innerHTML=segundos;
+
+},1000);
+
+</script>
+
+</body>
+</html>
